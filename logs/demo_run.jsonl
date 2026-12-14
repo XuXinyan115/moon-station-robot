@@ -1,0 +1,8 @@
+{"ts": 1797234798.41, "type": "action", "action": "undock", "status": "SUCCESS", "elapsed_s": 0.0, "reason": ""}
+{"ts": 1797234798.42, "type": "vision", "event": "detect_line", "ok": true, "reason": "", "offset": 0.5, "direction": "straight", "area_ratio": 11.55}
+{"ts": 1797234798.43, "type": "vision", "event": "detect_obstacle", "ok": false, "reason": "below_threshold", "direction": "none", "area_ratio": 0.0}
+{"ts": 1797234798.43, "type": "vision", "event": "confirm_grasp", "ok": false, "reason": "sample_not_in_gripper", "area_ratio": 0.0}
+{"ts": 1797234798.74, "type": "vision", "event": "confirm_grasp", "ok": false, "reason": "sample_not_in_gripper", "area_ratio": 0.0}
+{"ts": 1797234799.05, "type": "vision", "event": "confirm_grasp", "ok": false, "reason": "sample_not_in_gripper", "area_ratio": 0.0}
+{"ts": 1797234799.36, "type": "action", "action": "grab_sample", "status": "FAIL", "elapsed_s": 0.93, "reason": "grasp_not_confirmed"}
+{"ts": 1797234799.41, "type": "vision", "event": "detect_aruco", "ok": true, "reason": "", "id": 1, "role": "样本1", "area_ratio": 46.1}

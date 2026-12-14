@@ -1,0 +1,10 @@
+{"ts": 1797147725.05, "type": "action", "action": "undock", "status": "SUCCESS", "elapsed_s": 0.0, "reason": ""}
+{"ts": 1797147725.05, "type": "action", "action": "grab_sample", "status": "SUCCESS", "elapsed_s": 0.0, "reason": ""}
+{"ts": 1797161529.25, "type": "action", "action": "undock", "status": "SUCCESS", "elapsed_s": 0.0, "reason": ""}
+{"ts": 1797161529.25, "type": "action", "action": "grab_sample", "status": "SUCCESS", "elapsed_s": 0.0, "reason": ""}
+{"ts": 1797164470.86, "type": "action", "action": "undock", "status": "SUCCESS", "elapsed_s": 0.0, "reason": ""}
+{"ts": 1797164470.87, "type": "action", "action": "grab_sample", "status": "SUCCESS", "elapsed_s": 0.01, "reason": ""}
+{"ts": 1797164842.12, "type": "action", "action": "undock", "status": "SUCCESS", "elapsed_s": 0.0, "reason": ""}
+{"ts": 1797164843.04, "type": "action", "action": "grab_sample", "status": "FAIL", "elapsed_s": 0.91, "reason": "grasp_not_confirmed"}
+{"ts": 1797165056.65, "type": "action", "action": "undock", "status": "SUCCESS", "elapsed_s": 0.0, "reason": ""}
+{"ts": 1797165056.65, "type": "action", "action": "grab_sample", "status": "SUCCESS", "elapsed_s": 0.01, "reason": ""}
